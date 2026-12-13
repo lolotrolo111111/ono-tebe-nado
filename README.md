@@ -1,1 +1,7 @@
-https://github.com/lolotrolo111111/ono-tebe-nado
+# Оно тебе надо
+
+Учебный проект: страница аукциона на HTML и CSS.
+
+Репозиторий проекта: https://github.com/lolotrolo111111/ono-tebe-nado
+
+Чтобы посмотреть страницу, откройте `index.html` в браузере.
